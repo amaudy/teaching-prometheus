@@ -8,16 +8,6 @@ output "droplet_id" {
   value       = digitalocean_droplet.prometheus_server.id
 }
 
-output "prometheus_url" {
-  description = "Prometheus web interface URL"
-  value       = "http://${digitalocean_droplet.prometheus_server.ipv4_address}:9090"
-}
-
-output "grafana_url" {
-  description = "Grafana web interface URL"
-  value       = "http://${digitalocean_droplet.prometheus_server.ipv4_address}:3000"
-}
-
 output "ssh_connection" {
   description = "SSH connection command"
   value       = "ssh root@${digitalocean_droplet.prometheus_server.ipv4_address}"
