@@ -56,16 +56,16 @@ Before we begin, ensure you have:
 - **Network**: Firewall configured to allow your IP only
 
 ### Access Requirements
-- **SSH Key**: Private key at `/Users/webmaster/.ssh/addskills/addskills-mba`
+- **SSH Key**: Private key configured for your cloud provider
 - **SSH Access**: Root access to your droplet
 - **Internet Connection**: For downloading packages and accessing web interfaces
 
 ### Your Environment
 The Terraform configuration has already set up:
-- ✅ **Droplet**: Ubuntu 22.04 in Singapore region
-- ✅ **Firewall**: Ports 22 (SSH), 9090 (Prometheus), 3000 (Grafana) open to your IP
-- ✅ **SSH Key**: Configured for passwordless access
-- ✅ **Base System**: Updated and ready for monitoring stack installation
+- **Droplet**: Ubuntu 22.04 in Singapore region
+- **Firewall**: Ports 22 (SSH), 9090 (Prometheus), 3000 (Grafana) open to your IP
+- **SSH Key**: Configured for passwordless access
+- **Base System**: Updated and ready for monitoring stack installation
 
 ## Getting Your Server Information
 
@@ -73,7 +73,7 @@ First, let's get your server details from Terraform:
 
 ```bash
 # From your local machine (not the server)
-cd /Users/webmaster/sites/teaching-prometheus/terraform
+cd /path/to/your/terraform/directory
 terraform output
 ```
 
@@ -91,12 +91,13 @@ Use the SSH connection string from Terraform output:
 
 ```bash
 # Replace <droplet-ip> with your actual IP from terraform output
-ssh -i /Users/webmaster/.ssh/addskills/addskills-mba -o StrictHostKeyChecking=no root@<droplet-ip>
+# Replace <path-to-private-key> with your SSH key path
+ssh -i <path-to-private-key> -o StrictHostKeyChecking=no root@<droplet-ip>
 ```
 
 Example:
 ```bash
-ssh -i /Users/webmaster/.ssh/addskills/addskills-mba -o StrictHostKeyChecking=no root@157.245.57.132
+ssh -i ~/.ssh/my-monitoring-key -o StrictHostKeyChecking=no root@157.245.57.132
 ```
 
 Once connected, you should see a prompt like:
@@ -149,19 +150,19 @@ Replace `<droplet-ip>` with your actual server IP from the terraform output.
 
 We're using native installation (not Docker) because:
 
-### ✅ **Better for Learning**
+### **Better for Learning**
 - See exactly how each component works
 - Understand systemd service management
 - Learn Linux system administration
 - Direct access to logs and configuration files
 
-### ✅ **Production-Like Environment**  
+### **Production-Like Environment**  
 - How most enterprises actually deploy monitoring
 - Better performance with direct system access
 - Easier debugging and troubleshooting
 - Real-world operational experience
 
-### ✅ **Full Control**
+### **Full Control**
 - Fine-grained security configuration
 - Custom optimization possibilities
 - Understanding of all dependencies
@@ -188,7 +189,7 @@ If you encounter issues:
 
 Now that your environment is ready, let's start installing the monitoring stack!
 
-**→ Continue to [Basic Installation](02-basic-installation.md)**
+**Continue to [Basic Installation](02-basic-installation.md)**
 
 ---
 

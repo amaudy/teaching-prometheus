@@ -5,11 +5,11 @@ This guide introduces you to PromQL (Prometheus Query Language) - the powerful l
 ## Overview
 
 By the end of this section, you'll understand:
-- ✅ How to write basic PromQL queries
-- ✅ Essential system metrics and their meanings
-- ✅ Functions for calculating rates and aggregations
-- ✅ Time series data concepts
-- ✅ How to explore data in both Prometheus and Grafana
+- How to write basic PromQL queries
+- Essential system metrics and their meanings
+- Functions for calculating rates and aggregations
+- Time series data concepts
+- How to explore data in both Prometheus and Grafana
 
 **Estimated time**: 20-25 minutes
 
@@ -500,13 +500,13 @@ group by (mountpoint) (node_filesystem_size_bytes)
 
 ## What We Learned
 
-✅ **PromQL basics**: Metric names, labels, values  
-✅ **Essential metrics**: CPU, memory, disk, network  
-✅ **Rate calculations**: Converting counters to useful rates  
-✅ **Aggregation functions**: avg, sum, max, min  
-✅ **Time ranges**: [5m], [1h], [1d] syntax  
-✅ **Practical queries**: Real monitoring calculations  
-✅ **Grafana integration**: Using queries in dashboards  
+- **PromQL basics**: Metric names, labels, values  
+- **Essential metrics**: CPU, memory, disk, network  
+- **Rate calculations**: Converting counters to useful rates  
+- **Aggregation functions**: avg, sum, max, min  
+- **Time ranges**: [5m], [1h], [1d] syntax  
+- **Practical queries**: Real monitoring calculations  
+- **Grafana integration**: Using queries in dashboards  
 
 ## Understanding Your Data
 

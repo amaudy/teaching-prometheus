@@ -5,11 +5,11 @@ This guide transforms your learning environment into a production-ready monitori
 ## Overview
 
 By the end of this section, you'll have:
-- ✅ Secured your monitoring stack with authentication and encryption
-- ✅ Optimized performance for scale and efficiency  
-- ✅ Implemented backup and disaster recovery procedures
-- ✅ Set up comprehensive monitoring of your monitoring stack
-- ✅ Applied operational best practices for long-term maintenance
+- Secured your monitoring stack with authentication and encryption
+- Optimized performance for scale and efficiency  
+- Implemented backup and disaster recovery procedures
+- Set up comprehensive monitoring of your monitoring stack
+- Applied operational best practices for long-term maintenance
 
 **Estimated time**: 60-90 minutes
 
@@ -1046,12 +1046,12 @@ EOF
 
 ## What We Accomplished
 
-✅ **Security hardening** with authentication, encryption, and firewall protection  
-✅ **Performance optimization** through storage tuning and query optimization  
-✅ **Backup and disaster recovery** with automated backups and recovery procedures  
-✅ **Comprehensive monitoring** of the monitoring infrastructure itself  
-✅ **Operational procedures** for change management and maintenance  
-✅ **Production readiness** with checklists and documentation  
+- **Security hardening** with authentication, encryption, and firewall protection  
+- **Performance optimization** through storage tuning and query optimization  
+- **Backup and disaster recovery** with automated backups and recovery procedures  
+- **Comprehensive monitoring** of the monitoring infrastructure itself  
+- **Operational procedures** for change management and maintenance  
+- **Production readiness** with checklists and documentation  
 
 ## Key Production Principles Applied
 

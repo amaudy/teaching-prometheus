@@ -2,7 +2,7 @@
 
 A comprehensive, hands-on course for learning Prometheus, Grafana, and monitoring best practices from beginner to production-ready deployment.
 
-## 📚 Course Overview
+## Course Overview
 
 This course takes you on a complete journey through modern monitoring infrastructure. Starting from basic concepts, you'll build a production-ready monitoring stack with security, performance optimization, and operational best practices.
 
@@ -14,13 +14,13 @@ This course takes you on a complete journey through modern monitoring infrastruc
 ```
 
 **Learning approach:**
-- ✅ **Hands-on practice** - Build everything from scratch
-- ✅ **Progressive complexity** - From basics to production
-- ✅ **Real-world scenarios** - Practical exercises and problems
-- ✅ **Copy-paste friendly** - All commands ready to execute
-- ✅ **Production ready** - Security, performance, and operations
+- **Hands-on practice** - Build everything from scratch
+- **Progressive complexity** - From basics to production
+- **Real-world scenarios** - Practical exercises and problems
+- **Copy-paste friendly** - All commands ready to execute
+- **Production ready** - Security, performance, and operations
 
-## 🎯 Learning Objectives
+## Learning Objectives
 
 By completing this course, you will:
 
@@ -43,7 +43,7 @@ By completing this course, you will:
 - Plan monitoring strategies for production environments
 - Understand monitoring observability principles
 
-## 📖 Course Structure
+## Course Structure
 
 ### Foundation Phase
 
@@ -100,7 +100,7 @@ By completing this course, you will:
 - Security checklists and operational guides
 - Emergency procedures and best practices
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -141,7 +141,7 @@ By completing this course, you will:
 All sections in sequence (recommended for production use)
 ```
 
-## 🛠 Technology Stack
+## Technology Stack
 
 ### Core Components
 
@@ -165,20 +165,20 @@ All sections in sequence (recommended for production use)
 
 This course uses native installation instead of Docker because:
 
-✅ **Better Learning**: See how components actually work  
-✅ **Production Reality**: How most enterprises deploy monitoring  
-✅ **Debugging Skills**: Direct access to logs and configuration  
-✅ **Performance**: Lower overhead and better resource utilization  
-✅ **Operations**: Real-world system administration experience  
+- **Better Learning**: See how components actually work  
+- **Production Reality**: How most enterprises deploy monitoring  
+- **Debugging Skills**: Direct access to logs and configuration  
+- **Performance**: Lower overhead and better resource utilization  
+- **Operations**: Real-world system administration experience  
 
-## 📊 Course Metrics
+## Course Metrics
 
 **Content Statistics:**
-- 🕒 **Total Time**: ~4-5 hours hands-on learning
-- 📄 **Guides**: 8 comprehensive sections
-- 💻 **Commands**: 200+ copy-paste ready examples
-- 🔍 **Queries**: 50+ PromQL examples and patterns
-- 🛠 **Exercises**: 5 practical scenarios with solutions
+- **Total Time**: ~4-5 hours hands-on learning
+- **Guides**: 8 comprehensive sections
+- **Commands**: 200+ copy-paste ready examples
+- **Queries**: 50+ PromQL examples and patterns
+- **Exercises**: 5 practical scenarios with solutions
 
 **Difficulty Progression:**
 ```
@@ -189,7 +189,7 @@ Started  →  Grafana Setup  Exercises  →  Ready
            First Queries   Troubleshooting
 ```
 
-## 🎓 Learning Outcomes Assessment
+## Learning Outcomes Assessment
 
 ### Beginner Level (Sections 1-3)
 After completing the foundation, you should be able to:
@@ -219,7 +219,7 @@ After mastering the content, you should be able to:
 - [ ] Mentor others in monitoring best practices
 - [ ] Contribute to monitoring projects and communities
 
-## 🔗 Architecture Decisions
+## Architecture Decisions
 
 ### Native vs Containerized
 
@@ -227,11 +227,11 @@ This course chooses native installation for educational value:
 
 | Decision Factor | Native Choice | Alternative |
 |----------------|---------------|-------------|
-| **Learning Depth** | ✅ See all components | ❌ Abstracted by containers |
-| **Debugging** | ✅ Direct system access | ❌ Container complexity |
-| **Performance** | ✅ No container overhead | ❌ Additional layers |
-| **Production Reality** | ✅ Common enterprise pattern | ❌ Varies by organization |
-| **Operational Skills** | ✅ Linux system administration | ❌ Container orchestration |
+| **Learning Depth** | See all components | Abstracted by containers |
+| **Debugging** | Direct system access | Container complexity |
+| **Performance** | No container overhead | Additional layers |
+| **Production Reality** | Common enterprise pattern | Varies by organization |
+| **Operational Skills** | Linux system administration | Container orchestration |
 
 ### Security Model
 
@@ -249,7 +249,7 @@ Security is integrated throughout, not added later:
 - Defense in depth
 - Regular security updates
 
-## 📚 Additional Resources
+## Additional Resources
 
 ### Official Documentation
 - [Prometheus Documentation](https://prometheus.io/docs/)
@@ -267,7 +267,7 @@ Security is integrated throughout, not added later:
 - [Cortex](https://cortexproject.io/) - Multi-tenant Prometheus
 - [OpenTelemetry](https://opentelemetry.io/) - Modern observability
 
-## 🤝 Contributing and Feedback
+## Contributing and Feedback
 
 ### How to Contribute
 - **Found an issue?** Open an issue with detailed steps to reproduce
@@ -275,20 +275,45 @@ Security is integrated throughout, not added later:
 - **Want new content?** Suggest additional exercises or topics
 - **Documentation fixes?** Typos and clarity improvements welcome
 
+### Security Guidelines for Contributors
+
+**CRITICAL: Never commit sensitive information!**
+
+Before contributing, ensure you:
+- **Remove all API tokens, keys, and passwords** from code and documentation
+- **Use placeholder values** like `your-token-here` or `REPLACE_WITH_YOUR_TOKEN`
+- **Check .gitignore coverage** for sensitive file patterns
+- **Review diffs carefully** before committing
+- **Use example/dummy data** instead of real credentials
+
+**Common sensitive data to avoid:**
+- DigitalOcean tokens (`dop_v1_...`)
+- SSH private keys or key paths
+- IP addresses and server details
+- Default passwords and credentials
+- Personal file paths (`/Users/yourname/...`)
+
+**If you accidentally commit sensitive data:**
+1. Remove the sensitive content immediately
+2. Use `git filter-branch` or BFG Repo-Cleaner to remove from history
+3. Rotate any exposed credentials immediately
+4. Consider the exposed credentials compromised
+
 ### Course Philosophy
 This course maintains focus on:
 - **Practical learning** over theoretical concepts
 - **Production readiness** over quick demos
 - **Deep understanding** over surface coverage
 - **Real-world skills** over certification preparation
+- **Security awareness** throughout the learning process
 
-## 📋 Troubleshooting Common Issues
+## Troubleshooting Common Issues
 
 ### Before You Start
-- ✅ Ensure your server meets minimum requirements (4GB RAM, 2+ cores)
-- ✅ Verify SSH connectivity with private key
-- ✅ Check that necessary ports are open in firewall
-- ✅ Confirm you have root or sudo access
+- Ensure your server meets minimum requirements (4GB RAM, 2+ cores)
+- Verify SSH connectivity with private key
+- Check that necessary ports are open in firewall
+- Confirm you have root or sudo access
 
 ### During the Course
 - 🔍 **Commands not working?** Check syntax and file paths carefully
@@ -302,7 +327,7 @@ This course maintains focus on:
 3. **Review recent logs**: Look for error messages
 4. **Verify basics**: Service status, network connectivity, file permissions
 
-## 🏆 Course Completion
+## Course Completion
 
 ### Final Project Checklist
 - [ ] Complete monitoring stack installed and secured
@@ -322,11 +347,11 @@ After completing this course, consider:
 
 ---
 
-## 🌟 Start Your Monitoring Journey
+## Start Your Monitoring Journey
 
 Ready to become a monitoring expert? Begin with the foundation:
 
-**[📖 Start with Getting Started →](01-getting-started.md)**
+**[Start with Getting Started →](01-getting-started.md)**
 
 ---
 

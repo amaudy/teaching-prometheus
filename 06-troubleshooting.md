@@ -5,12 +5,12 @@ This guide helps you diagnose and fix common issues you'll encounter when runnin
 ## Overview
 
 By the end of this section, you'll know how to:
-- ✅ Diagnose service startup problems
-- ✅ Fix configuration and networking issues
-- ✅ Debug data collection and storage problems
-- ✅ Resolve Grafana connectivity issues
-- ✅ Use diagnostic tools effectively
-- ✅ Prevent common operational problems
+- Diagnose service startup problems
+- Fix configuration and networking issues
+- Debug data collection and storage problems
+- Resolve Grafana connectivity issues
+- Use diagnostic tools effectively
+- Prevent common operational problems
 
 **Estimated time**: 30-40 minutes
 
@@ -855,13 +855,13 @@ tar -czf /tmp/prometheus-config-backup-$(date +%Y%m%d).tar.gz \
 
 ## Key Troubleshooting Principles
 
-✅ **Start with the basics**: Service status, logs, connectivity  
-✅ **Follow the data flow**: Check each step from collection to visualization  
-✅ **Use built-in tools**: promtool, systemctl, journalctl  
-✅ **Isolate the problem**: Test components individually  
-✅ **Check recent changes**: What changed before the problem started?  
-✅ **Monitor the monitoring**: Set up alerts for your monitoring stack  
-✅ **Document solutions**: Keep a record of fixes for future reference  
+- **Start with the basics**: Service status, logs, connectivity  
+- **Follow the data flow**: Check each step from collection to visualization  
+- **Use built-in tools**: promtool, systemctl, journalctl  
+- **Isolate the problem**: Test components individually  
+- **Check recent changes**: What changed before the problem started?  
+- **Monitor the monitoring**: Set up alerts for your monitoring stack  
+- **Document solutions**: Keep a record of fixes for future reference  
 
 ## What We Learned
 

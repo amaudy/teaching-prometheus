@@ -500,14 +500,14 @@ systemctl restart prometheus
 
 | Aspect | Native Installation | Docker Installation |
 |--------|-------------------|-------------------|
-| **Learning Value** | ✅ See internals clearly | ⚠️ Abstracted components |
-| **Performance** | ✅ Direct system access | ⚠️ Container overhead |
-| **Security** | ✅ Fine-grained control | ⚠️ Container complexity |
-| **Debugging** | ✅ Direct log access | ⚠️ Container layers |
-| **Updates** | ⚠️ Manual process | ✅ Image updates |
-| **Scaling** | ⚠️ Manual configuration | ✅ Orchestration tools |
-| **Resource Usage** | ✅ Lower overhead | ⚠️ Additional runtime |
-| **Backup** | ⚠️ Multiple directories | ✅ Volume snapshots |
+| **Learning Value** | Better: See internals clearly | Limitation: Abstracted components |
+| **Performance** | Better: Direct system access | Limitation: Container overhead |
+| **Security** | Better: Fine-grained control | Limitation: Container complexity |
+| **Debugging** | Better: Direct log access | Limitation: Container layers |
+| **Updates** | Limitation: Manual process | Better: Image updates |
+| **Scaling** | Limitation: Manual configuration | Better: Orchestration tools |
+| **Resource Usage** | Better: Lower overhead | Limitation: Additional runtime |
+| **Backup** | Limitation: Multiple directories | Better: Volume snapshots |
 
 ### When to Choose Native
 
@@ -705,15 +705,15 @@ Documentation: https://internal-wiki.company.com/monitoring
 
 ---
 
-## Congratulations! 🎉
+## Congratulations!
 
 You've completed the Prometheus Labs learning journey! You now have:
 
-✅ **Comprehensive monitoring knowledge** from basics to production  
-✅ **Hands-on experience** with real-world scenarios  
-✅ **Troubleshooting skills** for operational challenges  
-✅ **Production-ready setup** with security and performance optimization  
-✅ **Reference materials** for ongoing operations  
+- **Comprehensive monitoring knowledge** from basics to production  
+- **Hands-on experience** with real-world scenarios  
+- **Troubleshooting skills** for operational challenges  
+- **Production-ready setup** with security and performance optimization  
+- **Reference materials** for ongoing operations  
 
 ## What's Next?
 

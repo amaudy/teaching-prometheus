@@ -5,11 +5,11 @@ This guide provides practical exercises to deepen your understanding of Promethe
 ## Overview
 
 By the end of this section, you'll have:
-- ✅ Created custom application monitoring
-- ✅ Set up alerting rules and conditions
-- ✅ Built custom Grafana dashboards
-- ✅ Monitored log-based metrics (advanced)
-- ✅ Real experience with operational monitoring
+- Created custom application monitoring
+- Set up alerting rules and conditions
+- Built custom Grafana dashboards
+- Monitored log-based metrics (advanced)
+- Real experience with operational monitoring
 
 **Estimated time**: 45-60 minutes
 
@@ -901,12 +901,12 @@ cache_size_bytes / 1024 / 1024
 
 ## What We Accomplished
 
-✅ **Custom application monitoring** with Flask and prometheus_client  
-✅ **Comprehensive alerting rules** for system and application metrics  
-✅ **Custom Grafana dashboards** with multiple visualization types  
-✅ **Log-based metrics** using mtail for structured log processing  
-✅ **Multi-service monitoring** simulating a real microservices environment  
-✅ **End-to-end monitoring** from metrics collection to visualization and alerting  
+- **Custom application monitoring** with Flask and prometheus_client  
+- **Comprehensive alerting rules** for system and application metrics  
+- **Custom Grafana dashboards** with multiple visualization types  
+- **Log-based metrics** using mtail for structured log processing  
+- **Multi-service monitoring** simulating a real microservices environment  
+- **End-to-end monitoring** from metrics collection to visualization and alerting  
 
 ## Key Skills Developed
 

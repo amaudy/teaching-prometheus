@@ -5,11 +5,11 @@ This guide walks you through installing Prometheus and Node Exporter natively on
 ## Overview
 
 By the end of this section, you'll have:
-- ✅ Prometheus running on port 9090
-- ✅ Node Exporter running on port 9100  
-- ✅ Both services managed by systemd
-- ✅ Basic configuration files in place
-- ✅ Services collecting and storing metrics
+- Prometheus running on port 9090
+- Node Exporter running on port 9100  
+- Both services managed by systemd
+- Basic configuration files in place
+- Services collecting and storing metrics
 
 **Estimated time**: 15-20 minutes
 
@@ -386,18 +386,18 @@ promtool check config /etc/prometheus/prometheus.yml
 
 ## What We Accomplished
 
-✅ **Prometheus installed and running** on port 9090  
-✅ **Node Exporter installed and running** on port 9100  
-✅ **systemd services** managing both processes  
-✅ **Basic monitoring** of system metrics  
-✅ **Web interface** accessible from your browser  
-✅ **Configuration management** set up for future changes  
+- **Prometheus installed and running** on port 9090  
+- **Node Exporter installed and running** on port 9100  
+- **systemd services** managing both processes  
+- **Basic monitoring** of system metrics  
+- **Web interface** accessible from your browser  
+- **Configuration management** set up for future changes  
 
 ## What's Next?
 
 Now that Prometheus and Node Exporter are running, let's add Grafana for beautiful visualizations!
 
-**→ Continue to [Grafana Setup](03-grafana-setup.md)**
+**Continue to [Grafana Setup](03-grafana-setup.md)**
 
 ---
 

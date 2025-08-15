@@ -5,10 +5,10 @@ This guide walks you through installing Grafana and connecting it to your Promet
 ## Overview
 
 By the end of this section, you'll have:
-- ✅ Grafana running on port 3000
-- ✅ Prometheus configured as a data source  
-- ✅ Popular monitoring dashboards imported
-- ✅ Understanding of Grafana's interface and capabilities
+- Grafana running on port 3000
+- Prometheus configured as a data source  
+- Popular monitoring dashboards imported
+- Understanding of Grafana's interface and capabilities
 
 **Estimated time**: 10-15 minutes
 
@@ -107,7 +107,7 @@ You should see:
 
 ### Add Prometheus Data Source
 
-1. **Navigate**: Click the gear icon (⚙️) → "Data Sources"
+1. **Navigate**: Click the gear icon → "Data Sources"
 2. **Add data source**: Click "Add data source" 
 3. **Select Prometheus**: Click on "Prometheus" from the list
 4. **Configure connection**:
@@ -119,7 +119,7 @@ You should see:
 
 5. **Save & Test**: Click "Save & Test" at the bottom
 
-You should see: ✅ "Data source is working"
+You should see: "Data source is working"
 
 **Troubleshooting data source connection:**
 ```bash
@@ -177,7 +177,7 @@ Try importing these popular dashboard IDs:
 
 ### Navigate Dashboards
 
-1. **Home icon** (🏠) → "Home"
+1. **Home icon** → "Home"
 2. **Recent dashboards** show your imported dashboards
 3. **Browse** folder shows all available dashboards
 
@@ -233,7 +233,7 @@ Try different time ranges to see how your system performed over time.
    up
    ```
 4. **See result**: Shows which targets are up (1) or down (0)
-5. **Save dashboard**: Click "Save" (💾) icon
+5. **Save dashboard**: Click "Save" icon
 
 **This query shows:**
 - `up{job="prometheus"}` = 1 (Prometheus is running)
@@ -354,12 +354,12 @@ grafana-cli admin validate-config
 
 ## What We Accomplished
 
-✅ **Grafana installed and running** on port 3000  
-✅ **Prometheus data source** configured and tested  
-✅ **Professional dashboards** imported and working  
-✅ **System monitoring** visualization in place  
-✅ **Interface knowledge** to navigate and customize  
-✅ **Security basics** with changed admin password  
+- **Grafana installed and running** on port 3000  
+- **Prometheus data source** configured and tested  
+- **Professional dashboards** imported and working  
+- **System monitoring** visualization in place  
+- **Interface knowledge** to navigate and customize  
+- **Security basics** with changed admin password  
 
 ## Understanding Your Stack
 
@@ -380,7 +380,7 @@ Node Exporter → Prometheus → Grafana → Beautiful Dashboards
 
 Now that you can visualize your metrics, let's learn how to query them directly with PromQL!
 
-**→ Continue to [First Queries](04-first-queries.md)**
+**Continue to [First Queries](04-first-queries.md)**
 
 ---
 
